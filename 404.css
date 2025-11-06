@@ -1,0 +1,74 @@
+/* Estilos para la página 404 */
+
+#error404 {
+padding: 150px 0; /* Más espacio para centrar visualmente */
+text-align: center;
+min-height: 70vh; /* Asegura que ocupe gran parte de la pantalla */
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.error404__wrapper {
+    max-width: 800px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* Título 404 grande, estilo Pricedown (amarillo GTA) */
+.error404__heading {
+    font-size: 18rem; /* Tamaño muy grande */
+    line-height: 1em;
+    margin-bottom: 0.1em;
+    color: var(--yellow-gta); /* Color amarillo definido en globalStyles.css */
+    font-weight: bold;
+    text-shadow:
+    0 0 5px var(--pink-gta), /* Un brillo rosa sutil */
+    0 0 10px rgba(0, 0, 0, 0.5); /* Sombra para resaltar */
+}
+
+/* Subtítulo "Página no encontrada", estilo Bank Gothic */
+.error404__subheading {
+    font-size: 4rem;
+    color: var(--pink-gta); /* Un toque de color rosa */
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    font-family: 'Bank Gothic', sans-serif;
+    letter-spacing: 0.1em;
+}
+
+/* Texto de información */
+.error404__info {
+    font-size: 2.2rem;
+    margin-bottom: 4rem;
+    color: var(--white-1);
+    /* Se mantiene la fuente Raleway por globalStyles.css */
+}
+
+/* Botones, ya estilizados por components.css y globalStyles.css */
+.error404__wrapper .button__wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+/* Media query para hacer el 404 más legible en móviles */
+@media only screen and (max-width: 600px) {
+    #error404 {
+    padding: 100px 0;
+    }
+    .error404__heading {
+        font-size: 12rem;
+    }
+    .error404__subheading {
+        font-size: 3rem;
+    }
+    .error404__info {
+        font-size: 1.8rem;
+    }
+    .error404__wrapper .button__wrapper {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+    }
+}

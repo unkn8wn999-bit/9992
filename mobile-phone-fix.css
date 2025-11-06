@@ -1,0 +1,40 @@
+a[href^="tel:"] {
+  color: inherit;
+  text-decoration: none;
+}
+
+.nav__icon svg {
+  color: var(--yellow-gta);
+}
+
+.footer__col4 a[href^="tel:"] {
+  color: var(--yellow-gta) !important;
+}
+
+.footer__col2 .footer__text__title {
+  color: var(--pink-gta) !important;
+}
+
+.footer__col2 .footer__text a {
+  color: var(--pink-gta) !important;
+}
+
+.footer__col2 .footer__text a:hover {
+  color: var(--yellow-gta) !important;
+}
+
+.menu__image__box--pink {
+  border-color: var(--pink-gta) !important;
+}
+
+.storeInfo__item:nth-child(2) {
+  border-color: var(--pink-gta) !important;
+}
+
+.storeInfo__item:nth-child(2) .storeInfo__title {
+  color: var(--pink-gta) !important;
+}
+
+.storeInfo__item:nth-child(2) .storeInfo__text {
+  color: var(--pink-gta) !important;
+}
